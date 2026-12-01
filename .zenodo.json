@@ -1,0 +1,18 @@
+{
+  "upload_type": "dataset",
+  "title": "DATASET NAME: descriptive subtitle",
+  "creators": [
+    {
+      "name": "Kulyk, Pavlo",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "The same text as the abstract in CITATION.cff: what was collected, when, from where, how much, how it was coded, and what is deliberately left out.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "first keyword",
+    "second keyword"
+  ],
+  "language": "eng"
+}

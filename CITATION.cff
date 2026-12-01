@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "DATASET NAME: descriptive subtitle"
+authors:
+  - family-names: Kulyk
+    given-names: Pavlo
+    affiliation: "Independent researcher"
+version: "2026.11"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+# doi: "10.5281/zenodo.NNNNNNNN"  # concept DOI: add after the first Zenodo release
+repository-code: "https://github.com/pavlo-kulyk/dataset-template"
+keywords:
+  - first keyword
+  - second keyword
+abstract: >-
+  The same text as the description in .zenodo.json and on Zenodo: what was collected, when,
+  from where, how much, how it was coded, and what is deliberately left out.
+# references:  # source publications, if any
+#   - type: article
+#     title: "…"
+#     authors:
+#       - family-names: …
+#         given-names: …
+#     journal: "…"
+#     year: 2024
+#     doi: "10.…"
